@@ -1,22 +1,5 @@
 # Don't allow dependencies to be used before they have been released for at least 1 week
 minimumReleaseAge: 10080
-minimumReleaseAgeExclude:
-  - '@next/env@16.4.1'
-  - '@next/swc-darwin-arm64@16.4.1'
-  - '@next/swc-darwin-x64@16.4.1'
-  - '@next/swc-linux-arm64-gnu@16.4.1'
-  - '@next/swc-linux-arm64-musl@16.4.1'
-  - '@next/swc-linux-x64-gnu@16.4.1'
-  - '@next/swc-linux-x64-musl@16.4.1'
-  - '@next/swc-win32-arm64-msvc@16.4.1'
-  - '@next/swc-win32-x64-msvc@16.4.1'
-  - next@16.4.1
-  - baseline-browser-mapping@2.11.29
-  - caniuse-lite@1.0.30001816
-  - electron-to-chromium@1.5.458
-  - node-releases@2.0.59
-  - watchpack@2.6.1
-  - '@city-of-helsinki/license-notices@0.2.0'
 
 # Don't warn about ignored build scripts
 ignoredBuiltDependencies: []
@@ -26,33 +9,37 @@ shamefullyHoist: true
 
 peerDependencyRules:
   allowedVersions:
-    eslint: '10'
+    eslint: "10"
 
 overrides:
   # The React Apollo codegen plugin still uses plugin-helpers 6.x with utils 11.x.
-  '@graphql-codegen/plugin-helpers>@graphql-tools/utils': '^12.0.3'
-  '@typescript-eslint/typescript-estree>minimatch': '>=9.0.7'
-  'brace-expansion': '>=5.0.8'
-  'browserslist@<4.28.7': '^4.28.7'
-  'cookie': '>=0.7.0'
-  'csstype': '3.2.3'
-  'dompurify': '>=3.4.12'
-  'fast-uri': '>=3.1.4'
-  'immutable': '>=5.1.8'
-  'isomorphic-dompurify': '2.26.0'
-  'js-cookie': '>=3.0.6'
-  'lodash': '>=4.18.1'
-  'postcss': '>=8.5.23'
-  'sharp': '>=0.35.5'
-  'shell-quote': '>=1.11.0'
-  'tmp': '>=0.2.6'
-  'uuid': '>=11.1.1'
-  'js-yaml@^3': '^4.2.0'
+  "@graphql-codegen/plugin-helpers>@graphql-tools/utils": "^12.0.3"
+  "@typescript-eslint/typescript-estree>minimatch": ">=9.0.7"
+  "brace-expansion": ">=5.0.8"
+  "browserslist@<4.28.7": "^4.28.7"
+  "cookie": ">=0.7.0"
+  "csstype": "3.2.3"
+  "dompurify": ">=3.4.12"
+  "fast-uri": ">=3.1.4"
+  "glob": ">=14.0.6 <15.0.0"
+  # test-exclude@6 does promisify(require('glob')) which requires the glob v7
+  # function-style export; glob >=9 exports an object and breaks jest --coverage
+  "test-exclude>glob": "^7.2.3"
+  "immutable": ">=5.1.8"
+  "isomorphic-dompurify": "2.26.0"
+  "js-cookie": ">=3.0.6"
+  "lodash": ">=4.18.1"
+  "postcss": ">=8.5.23"
+  "sharp": ">=0.35.5"
+  "shell-quote": ">=1.11.0"
+  "tmp": ">=0.2.6"
+  "uuid": ">=11.1.1"
+  "js-yaml@^3": "^4.2.0"
 
 allowBuilds:
-  '@parcel/watcher': true
-  '@sentry/cli': true
-  '@swc/core': true
+  "@parcel/watcher": true
+  "@sentry/cli": true
+  "@swc/core": true
   core-js: false
   msw: false
   sharp: true
