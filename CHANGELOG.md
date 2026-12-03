@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [2.23.4](https://github.com/City-of-Helsinki/palvelutarjotin-ui/compare/palvelutarjotin-ui-v2.23.3...palvelutarjotin-ui-v2.23.4) (2026-12-03)
+
+
+### Bug Fixes
+
+* Sonar fixes ([8e0da4c](https://github.com/City-of-Helsinki/palvelutarjotin-ui/commit/8e0da4c4e244463eb01c4e06272a5c25437711d5))
+
+
+### Dependencies
+
+* Bump glob from 13.0.6 to 14.0.6 ([bee35ac](https://github.com/City-of-Helsinki/palvelutarjotin-ui/commit/bee35ac365eb709872c1fa185cd20870bef0db08))
+* Bump terser from 5.51.2 to 5.51.4 ([9b20497](https://github.com/City-of-Helsinki/palvelutarjotin-ui/commit/9b20497658e279ecd45180887a042221a76ca1d2))
+
 ## [2.23.3](https://github.com/City-of-Helsinki/palvelutarjotin-ui/compare/palvelutarjotin-ui-v2.23.2...palvelutarjotin-ui-v2.23.3) (2026-11-26)
 
 
