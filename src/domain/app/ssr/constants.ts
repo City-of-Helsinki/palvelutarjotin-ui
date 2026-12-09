@@ -1,9 +1,9 @@
-import type { MenuType } from './types';
 import {
   DEFAULT_FOOTER_MENU_NAME,
   DEFAULT_HEADER_MENU_NAME,
   SUPPORTED_LANGUAGES,
 } from '../../../constants';
+import type { MenuType } from './types';
 
 export const DEFAULT_MENU_NAME: Record<
   MenuType,

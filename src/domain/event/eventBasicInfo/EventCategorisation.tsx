@@ -1,12 +1,12 @@
 import { useTranslation } from 'next-i18next';
 import * as React from 'react';
 
-import styles from './eventBasicInfo.module.scss';
 import { EventFieldsFragment } from '../../../generated/graphql';
 import useLocale from '../../../hooks/useLocale';
 import type { I18nNamespace } from '../../../types';
 import keywordArrayToText from '../../../utils/keywordArrayToText';
 import { getEventFields, getRealKeywords } from '../utils';
+import styles from './eventBasicInfo.module.scss';
 
 export const categorisationSectionTestId = 'categorisation-section-testid';
 

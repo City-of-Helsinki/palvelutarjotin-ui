@@ -14,26 +14,27 @@ peerDependencyRules:
 overrides:
   # The React Apollo codegen plugin still uses plugin-helpers 6.x with utils 11.x.
   "@graphql-codegen/plugin-helpers>@graphql-tools/utils": "^12.0.3"
-  "@typescript-eslint/typescript-estree>minimatch": ">=9.0.7"
+  # test-exclude 6 requires glob's old function export; v7 supports modern glob.
+  "babel-plugin-istanbul>test-exclude": "^7.0.1"
   "brace-expansion": ">=5.0.8"
   "browserslist@<4.28.7": "^4.28.7"
   "cookie": ">=0.7.0"
+  "cross-spawn@>=7 <8": "^7.1.1"
   "csstype": "3.2.3"
-  "dompurify": ">=3.4.12"
+  "dompurify": ">=3.5.0"
   "fast-uri": ">=3.1.4"
   "glob": ">=14.0.6 <15.0.0"
-  # test-exclude@6 does promisify(require('glob')) which requires the glob v7
-  # function-style export; glob >=9 exports an object and breaks jest --coverage
-  "test-exclude>glob": "^7.2.3"
   "immutable": ">=5.1.8"
   "isomorphic-dompurify": "2.26.0"
   "js-cookie": ">=3.0.6"
   "lodash": ">=4.18.1"
+  "minimatch@>=9 <11.0.10": "^11.0.10"
   "postcss": ">=8.5.23"
   "sharp": ">=0.35.5"
   "shell-quote": ">=1.11.0"
   "tmp": ">=0.2.6"
   "uuid": ">=11.1.1"
+  "ws@>=8 <9": "^8.23.1"
   "js-yaml@^3": "^4.2.0"
 
 allowBuilds:

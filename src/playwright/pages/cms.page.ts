@@ -1,8 +1,8 @@
 import type { Page } from '@playwright/test';
 
-import { BasePage } from './base.page';
 import { LANGUAGES } from '../constants';
 import { expect } from '../testWithFixtures';
+import { BasePage } from './base.page';
 
 export class CmsPage extends BasePage {
   constructor(page: Page) {

@@ -12,9 +12,6 @@ import NextLink from 'next/link';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import EnrolmentFormSection from './EnrolmentFormSection';
-import OccurrenceEnrolmentButton from './OccurrenceEnrolmentButton';
-import styles from './occurrences.module.scss';
 import { DATE_FORMAT } from '../../../constants';
 import {
   OccurrenceFieldsFragment,
@@ -35,6 +32,9 @@ import PlaceInfo, { PlaceInfoLinks } from '../../place/placeInfo/PlaceInfo';
 import CalendarButton from '../calendarButton/CalendarButton';
 import { EnrolmentType } from '../constants';
 import { getEnrolmentType } from '../utils';
+import EnrolmentFormSection from './EnrolmentFormSection';
+import OccurrenceEnrolmentButton from './OccurrenceEnrolmentButton';
+import styles from './occurrences.module.scss';
 
 const OccurrenceInfo: React.FC<{
   occurrence: OccurrenceFieldsFragment;

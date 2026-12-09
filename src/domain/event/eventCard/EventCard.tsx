@@ -4,8 +4,6 @@ import NextLink from 'next/link';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './eventCard.module.scss';
-import { getEventEnrolmentStatus, getOccurrenceDateStr } from './utils';
 import KeywordsList from '../../../common/components/keyword/KeywordsList';
 import SkeletonLoader from '../../../common/components/skeletonLoader/SkeletonLoader';
 import {
@@ -20,6 +18,8 @@ import sanitizeDomId from '../../../utils/sanitizeDomId';
 import { SCROLL_RESTORATION_ELEMENT_ID_PREFIX } from '../../events/constants';
 import PlaceText from '../../place/placeText/PlaceText';
 import { getEventPlaceholderImage } from '../utils';
+import styles from './eventCard.module.scss';
+import { getEventEnrolmentStatus, getOccurrenceDateStr } from './utils';
 
 interface Props {
   event: EventsFieldsFragment;

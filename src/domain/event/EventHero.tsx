@@ -1,10 +1,10 @@
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
+import Container from '../app/layout/Container';
 import BackFromEventDetailsButton from './BackFromEventDetailsButton';
 import EventImage from './eventImage/EventImage';
 import styles from './eventPage.module.scss';
-import Container from '../app/layout/Container';
 
 export const EventHero: React.FC<{
   imageUrl?: string;

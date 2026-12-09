@@ -2,11 +2,11 @@ import { CellContext } from '@tanstack/react-table';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import { getOrderedLanguages } from './utils';
 import SrOnly from '../../../common/components/SrOnly/SrOnly';
 import { OccurrenceFieldsFragment } from '../../../generated/graphql';
 import type { I18nNamespace } from '../../../types';
 import { skipFalsyType } from '../../../utils/typescript.utils';
+import { getOrderedLanguages } from './utils';
 
 export type LanguageCellProps = CellContext<OccurrenceFieldsFragment, unknown>;
 

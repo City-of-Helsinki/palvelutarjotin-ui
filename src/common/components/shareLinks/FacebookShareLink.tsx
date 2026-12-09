@@ -2,9 +2,9 @@ import { IconFacebook } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
+import type { I18nNamespace } from '../../../types';
 import ShareLinkBase from './ShareLinkBase';
 import { ShareLinkProps } from './types';
-import type { I18nNamespace } from '../../../types';
 
 const fbShareUrl = 'https://www.facebook.com/sharer/sharer.php';
 

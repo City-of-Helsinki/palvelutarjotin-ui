@@ -11,13 +11,6 @@ import take from 'lodash/take';
 import { TFunction, useTranslation } from 'next-i18next';
 import React from 'react';
 
-import DateCell from './DateCell';
-import EnrolmentError from './EnrolmentError';
-import LanguageCell from './LanguageCell';
-import OccurrenceInfo from './OccurrenceInfo';
-import styles from './occurrences.module.scss';
-import { useDateFiltering } from './useDateFiltering';
-import { getEnrolmentError } from './utils';
 import Table from '../../../common/components/table/Table';
 import {
   EventFieldsFragment,
@@ -37,6 +30,13 @@ import PlaceText from '../../place/placeText/PlaceText';
 import { EnrolmentType, OCCURRENCE_LIST_PAGE_SIZE } from '../constants';
 import DateFilter from '../dateFilter/DateFilter';
 import { getEnrolmentType } from '../utils';
+import DateCell from './DateCell';
+import EnrolmentError from './EnrolmentError';
+import LanguageCell from './LanguageCell';
+import OccurrenceInfo from './OccurrenceInfo';
+import styles from './occurrences.module.scss';
+import { useDateFiltering } from './useDateFiltering';
+import { getEnrolmentError } from './utils';
 
 interface Props {
   event: EventFieldsFragment;

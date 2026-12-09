@@ -1,13 +1,13 @@
 import {
-  EnrolmentFormFields,
-  IsPartOfCulturalRoute,
-} from './enrolmentForm/constants';
-import {
   EnrolEventQueueMutationInput,
   EnrolOccurrenceMutationInput,
   Language,
   NotificationType,
 } from '../../generated/graphql';
+import {
+  EnrolmentFormFields,
+  IsPartOfCulturalRoute,
+} from './enrolmentForm/constants';
 
 /**
  * Converts IsPartOfCulturalRoute.YES to true,

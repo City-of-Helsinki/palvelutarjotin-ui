@@ -9,12 +9,12 @@ import merge from 'deepmerge';
 import isEqual from 'lodash/isEqual';
 import { useRef } from 'react';
 
-import { createCMSApolloCache } from './cache';
 import type { CustomPageProps } from '../../../types';
 import isClient from '../../../utils/isClient';
 import { createErrorLink } from '../../app/apollo/errorLink';
 import AppConfig from '../config';
 import { rewriteInternalURLs } from '../utils';
+import { createCMSApolloCache } from './cache';
 
 let cmsApolloClient: ApolloClient<NormalizedCacheObject> | undefined;
 

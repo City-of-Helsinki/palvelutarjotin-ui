@@ -2,8 +2,8 @@ import { Button, ButtonVariant } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './enrolmentButton.module.scss';
 import type { I18nNamespace } from '../../../types';
+import styles from './enrolmentButton.module.scss';
 
 interface EnrolmentButtonProps {
   neededOccurrences?: number;

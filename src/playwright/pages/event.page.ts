@@ -3,8 +3,8 @@ import type { Locator, Page } from '@playwright/test';
 import { Language } from '../../types';
 import { LANGUAGES } from '../constants';
 import { expect } from '../testWithFixtures';
-import { BasePage } from './base.page';
 import { Translation } from '../types';
+import { BasePage } from './base.page';
 
 // Translations for the event page
 const TRANS = {

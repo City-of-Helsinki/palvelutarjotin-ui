@@ -9,8 +9,8 @@ import { RouterContext } from 'next/dist/shared/lib/router-context.shared-runtim
 import { NextRouter } from 'next/router';
 import React from 'react';
 
-import { CustomRenderOptions } from './testUtils';
 import { NotificationsProvider } from '../common/components/notificationsContext/NotificationsContext';
+import { CustomRenderOptions } from './testUtils';
 
 const mockRouter: NextRouter = {
   basePath: '',

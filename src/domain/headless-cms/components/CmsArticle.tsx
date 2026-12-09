@@ -7,13 +7,13 @@ import { BreadcrumbListItem } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import { getCmsCollectionList } from './utils';
 import PageMeta from '../../../common/components/meta/PageMeta';
 import { SUPPORTED_LANGUAGES } from '../../../constants';
 import { ArticleQuery, Post } from '../../../generated/graphql-cms';
 import type { I18nNamespace, Language } from '../../../types';
 import { getCmsArticlePath } from '../../app/routes/utils';
 import { stripLocaleFromUri } from '../utils';
+import { getCmsCollectionList } from './utils';
 
 const CmsArticle: React.FC<{
   article: ArticleQuery['post'];

@@ -2,9 +2,9 @@ import { Button, ButtonVariant, IconAngleUp } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
+import { EventFieldsFragment } from '../../generated/graphql';
 import styles from './eventPage.module.scss';
 import QueueFormSection from './occurrences/QueueFormSection';
-import { EventFieldsFragment } from '../../generated/graphql';
 
 export const QueueFormContainer: React.FC<{
   showQueueForm: boolean;

@@ -8,8 +8,6 @@ import NextLink from 'next/link';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './eventBasicInfo.module.scss';
-import EventCategorisation from './EventCategorisation';
 import KeywordsList from '../../../common/components/keyword/KeywordsList';
 import TextWithHTMLOrLineBreaks from '../../../common/components/textWithHTMLOrLineBreaks/TextWithHTMLOrLineBreaks';
 import { EventFieldsFragment } from '../../../generated/graphql';
@@ -19,6 +17,8 @@ import type { I18nNamespace } from '../../../types';
 import addUrlSlashes from '../../../utils/addUrlSlashes';
 import { ROUTES } from '../../app/routes/constants';
 import { getEventFields } from '../utils';
+import styles from './eventBasicInfo.module.scss';
+import EventCategorisation from './EventCategorisation';
 
 const QueueingAllowed: React.FC = () => {
   const { t } = useTranslation<I18nNamespace>();

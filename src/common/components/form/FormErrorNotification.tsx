@@ -3,9 +3,9 @@ import { Notification } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import * as React from 'react';
 
+import type { I18nNamespace } from '../../../types';
 import styles from './errorMessage.module.scss';
 import { doFocus as focusToFirstError } from './FocusToFirstError';
-import type { I18nNamespace } from '../../../types';
 
 const FormErrorNotification: React.FC<{
   errors: string[];

@@ -11,8 +11,6 @@ import {
   MenuQuery,
 } from '@city-of-helsinki/react-helsinki-headless-cms/apollo';
 
-import { initializeCMSApolloClient } from './apollo/apolloClient';
-import AppConfig from './config';
 import {
   DEFAULT_FOOTER_MENU_NAME,
   DEFAULT_HEADER_MENU_NAME,
@@ -20,6 +18,8 @@ import {
 import type { Language } from '../../types';
 import stringifyUrlObject from '../../utils/stringifyUrlObject';
 import { getCmsArticlePath, getCmsPagePath } from '../app/routes/utils';
+import { initializeCMSApolloClient } from './apollo/apolloClient';
+import AppConfig from './config';
 
 /**
  * Generates a URI ID based on an array of slugs and a locale.
