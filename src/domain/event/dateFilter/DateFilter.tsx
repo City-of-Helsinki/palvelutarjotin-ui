@@ -4,10 +4,10 @@ import { Button, ButtonVariant, DateInput, IconPen } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './dateFilter.module.scss';
 import { DATE_FORMAT } from '../../../common/components/form/fields/DateInputField';
 import useLocale from '../../../hooks/useLocale';
 import type { I18nNamespace } from '../../../types';
+import styles from './dateFilter.module.scss';
 
 export interface DateFilterProps {
   dateFiltersChanged: boolean;

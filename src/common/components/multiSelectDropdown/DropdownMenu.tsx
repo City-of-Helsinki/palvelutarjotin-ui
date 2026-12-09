@@ -1,8 +1,8 @@
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './dropdownMenu.module.scss';
 import type { I18nNamespace } from '../../../types';
+import styles from './dropdownMenu.module.scss';
 
 interface Props {
   isOpen: boolean;

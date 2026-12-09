@@ -1,7 +1,7 @@
 import * as Yup from 'yup';
 
-import { IsPartOfCulturalRoute } from './constants';
 import { VALIDATION_MESSAGE_KEYS } from '../../app/forms/constants';
+import { IsPartOfCulturalRoute } from './constants';
 
 type EnrolmentFormValidationSchemaProps = {
   minGroupSize?: number;

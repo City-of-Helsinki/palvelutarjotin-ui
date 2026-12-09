@@ -14,7 +14,6 @@ import {
 } from '@city-of-helsinki/react-helsinki-headless-cms';
 import React, { ReactElement } from 'react';
 
-import styles from './cmsPageSearch.module.scss';
 import {
   Page,
   PageIdType,
@@ -25,6 +24,7 @@ import Container from '../../../app/layout/Container';
 import { getCmsPagePath } from '../../../app/routes/utils';
 import { getEventPlaceholderImage } from '../../../event/utils';
 import { useCMSApolloClient } from '../../apollo/apolloClient';
+import styles from './cmsPageSearch.module.scss';
 
 const BLOCK_SIZE = 9;
 const SEARCH_DEBOUNCE_TIME = 500;

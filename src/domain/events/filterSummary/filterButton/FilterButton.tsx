@@ -3,8 +3,8 @@ import { IconCross, IconSize } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './filterButton.module.scss';
 import type { I18nNamespace } from '../../../../types';
+import styles from './filterButton.module.scss';
 
 export type FilterType = 'organisation' | 'categories';
 

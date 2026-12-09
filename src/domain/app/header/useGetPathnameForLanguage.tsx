@@ -5,9 +5,9 @@ import {
 import { useRouter } from 'next/router';
 import { useCallback } from 'react';
 
-import { useCmsLanguageOptions } from './useCmsLanguageOptions';
 import { getCmsHref, getHrefForNonCmsPage } from '../../headless-cms/utils';
 import { PATHNAMES } from '../routes/constants';
+import { useCmsLanguageOptions } from './useCmsLanguageOptions';
 
 export function useGetPathnameForLanguage() {
   const { pathname, query } = useRouter();

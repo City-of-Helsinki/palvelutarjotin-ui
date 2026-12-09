@@ -1,11 +1,11 @@
 import { isValid as isValidDate } from 'date-fns';
 
-import { KEYWORD_QUERY_PARAMS } from './constants';
-import { EventSearchFormValues } from './eventSearchForm/EventSearchForm';
 import { EVENT_LANGUAGES } from '../../constants';
 import { EventsQueryVariables } from '../../generated/graphql';
 import deleteEmptyPropertiesFromObject from '../../utils/deleteEmptyPropertiesFromObject';
 import { queryParameterToArray } from '../../utils/queryParameterToArray';
+import { KEYWORD_QUERY_PARAMS } from './constants';
+import { EventSearchFormValues } from './eventSearchForm/EventSearchForm';
 
 export const getSearchQueryObject = (
   values: EventSearchFormValues

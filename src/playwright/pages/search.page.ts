@@ -3,8 +3,8 @@ import type { Page } from '@playwright/test';
 import type { Language } from '../../types';
 import { LANGUAGES } from '../constants';
 import { expect } from '../testWithFixtures';
-import { SearchCapablePage } from './searchCapable.page';
 import { Translation } from '../types';
+import { SearchCapablePage } from './searchCapable.page';
 
 // Translations for the search page
 const TRANS = {

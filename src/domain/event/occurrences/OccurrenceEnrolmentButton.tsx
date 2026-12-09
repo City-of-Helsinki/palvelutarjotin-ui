@@ -3,10 +3,6 @@ import { IconAngleUp, Button, ButtonSize, ButtonVariant } from 'hds-react';
 import { TFunction, useTranslation } from 'next-i18next';
 import React from 'react';
 
-import EnrolmentError from './EnrolmentError';
-import styles from './occurrences.module.scss';
-import { enrolButtonColumnWidth } from './OccurrencesTable';
-import { getEnrolmentError } from './utils';
 import ExternalLink, {
   getExternalUrl,
 } from '../../../common/components/externalLink/ExternalLink';
@@ -18,6 +14,10 @@ import type { I18nNamespace } from '../../../types';
 import isEmail from '../../../utils/isEmail';
 import { formatIntoDate, formatIntoTime } from '../../../utils/time/format';
 import { isEnrolmentStarted } from '../../occurrence/utils';
+import EnrolmentError from './EnrolmentError';
+import styles from './occurrences.module.scss';
+import { enrolButtonColumnWidth } from './OccurrencesTable';
+import { getEnrolmentError } from './utils';
 
 interface Props {
   event: EventFieldsFragment;

@@ -9,11 +9,11 @@ import merge from 'deepmerge';
 import isEqual from 'lodash/isEqual';
 import { useRef } from 'react';
 
-import { createApolloCache } from './cache';
-import { createErrorLink } from './errorLink';
 import type { CustomPageProps } from '../../../types';
 import getEnvValue from '../../../utils/getEnvValue';
 import isClient from '../../../utils/isClient';
+import { createApolloCache } from './cache';
+import { createErrorLink } from './errorLink';
 
 let apolloClient: ApolloClient<NormalizedCacheObject> | undefined;
 

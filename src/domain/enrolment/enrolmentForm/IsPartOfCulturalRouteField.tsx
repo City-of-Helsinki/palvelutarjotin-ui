@@ -4,8 +4,8 @@ import { RadioButton, SelectionGroup } from 'hds-react';
 import { Trans, useTranslation } from 'next-i18next';
 import React from 'react';
 
-import { IsPartOfCulturalRoute, nameToLabelPath } from './constants';
 import type { I18nNamespace } from '../../../types';
+import { IsPartOfCulturalRoute, nameToLabelPath } from './constants';
 
 type Props = {
   formikFieldName: string;

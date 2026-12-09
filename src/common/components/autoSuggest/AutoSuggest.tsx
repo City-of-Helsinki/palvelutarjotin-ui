@@ -3,18 +3,18 @@ import { IconCheck, IconCross } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import * as React from 'react';
 
-import {
-  ACCESSIBILITY_EVENT_TYPE,
-  valueEventAriaMessage,
-  valueFocusAriaMessage,
-} from './accessibility';
-import styles from './autoSuggest.module.scss';
 import useKeyboardNavigation from '../../../hooks/useDropdownKeyboardNavigation';
 import useLocale from '../../../hooks/useLocale';
 import type { I18nNamespace, Language } from '../../../types';
 import ScrollIntoViewWithFocus from '../scrollIntoViewWithFocus/ScrollIntoViewWithFocus';
 import InputWrapper from '../textInput/InputWrapper';
 import inputStyles from '../textInput/inputWrapper.module.scss';
+import {
+  ACCESSIBILITY_EVENT_TYPE,
+  valueEventAriaMessage,
+  valueFocusAriaMessage,
+} from './accessibility';
+import styles from './autoSuggest.module.scss';
 
 export type AutoSuggestOption = {
   label: string | React.ReactElement;

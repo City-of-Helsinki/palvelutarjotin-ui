@@ -15,13 +15,13 @@ import {
   PostsQueryVariables,
 } from '@city-of-helsinki/react-helsinki-headless-cms/apollo';
 
+import { SUPPORTED_LANGUAGES } from '../../../constants';
 import {
   ARTICLES_AMOUNT_LIMIT as ALL_ARTICLES_AMOUNT_LIMIT,
   DEFAULT_MENU_NAME,
   PAGES_AMOUNT_LIMIT as ALL_PAGES_AMOUNT_LIMIT,
 } from './constants';
 import { MenuType, PageUriInfo } from './types';
-import { SUPPORTED_LANGUAGES } from '../../../constants';
 
 /**
  * Service class for executing common Apollo queries related to CMS data.

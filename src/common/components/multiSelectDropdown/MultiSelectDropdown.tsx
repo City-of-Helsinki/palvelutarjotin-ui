@@ -9,14 +9,14 @@ import {
 import { useTranslation } from 'next-i18next';
 import React, { ReactNode } from 'react';
 
-import DropdownMenu from './DropdownMenu';
-import styles from './multiSelectDropdown.module.scss';
 import useKeyboardNavigation from '../../../hooks/useDropdownKeyboardNavigation';
 import type { I18nNamespace } from '../../../types';
 import sanitizeDomId from '../../../utils/sanitizeDomId';
 import { skipFalsyType } from '../../../utils/typescript.utils';
 import ScrollIntoViewWithFocus from '../scrollIntoViewWithFocus/ScrollIntoViewWithFocus';
 import SearchLabel from '../search/searchLabel/SearchLabel';
+import DropdownMenu from './DropdownMenu';
+import styles from './multiSelectDropdown.module.scss';
 
 /**
  * Get the sorting key for a React element or string.

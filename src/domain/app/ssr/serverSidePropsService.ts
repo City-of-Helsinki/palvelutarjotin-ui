@@ -1,13 +1,13 @@
 import type { GetServerSidePropsContext, GetStaticPropsContext } from 'next';
 
-import { CommonApolloQueriesService } from './commonApolloQueriesService';
-import { isSupportedLanguage } from './types';
 import { DEFAULT_LANGUAGE } from '../../../constants';
 import getLocalizationProps from '../../../utils/getLocalizationProps';
 import {
   addCmsApolloState,
   initializeCMSApolloClient,
 } from '../../headless-cms/apollo/apolloClient';
+import { CommonApolloQueriesService } from './commonApolloQueriesService';
+import { isSupportedLanguage } from './types';
 
 /**
  * Service class for fetching and caching common props for server-side rendering (SSR) or static site generation (SSG).

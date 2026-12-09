@@ -3,6 +3,12 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import React, { ReactElement } from 'react';
 
+import LoadingSpinner from '../../common/components/loadingSpinner/LoadingSpinner';
+import type { I18nNamespace } from '../../types';
+import Container from '../app/layout/Container';
+import PageWrapper from '../app/layout/PageWrapper';
+import { ROUTES } from '../app/routes/constants';
+import BannerHero from '../bannerHero/BannerHero';
 import EventList from './eventList/EventList';
 import EventSearchForm, {
   EventSearchFormValues,
@@ -13,12 +19,6 @@ import { PopularKeywords } from './PopularKeywords';
 import useHashlessReturnPathScrollFix from './useHashlessReturnPathScrollFix';
 import { useUpcomingEvents } from './useUpcomingEvents';
 import { getSearchQueryObject } from './utils';
-import LoadingSpinner from '../../common/components/loadingSpinner/LoadingSpinner';
-import type { I18nNamespace } from '../../types';
-import Container from '../app/layout/Container';
-import PageWrapper from '../app/layout/PageWrapper';
-import { ROUTES } from '../app/routes/constants';
-import BannerHero from '../bannerHero/BannerHero';
 
 const panelStates = {
   closed: PanelState.Condensed,

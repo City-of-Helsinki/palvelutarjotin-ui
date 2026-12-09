@@ -3,12 +3,12 @@ import { Notification, Button, ButtonVariant, IconAngleUp } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './eventPage.module.scss';
-import EnrolmentFormSection from './occurrences/EnrolmentFormSection';
 import {
   EventFieldsFragment,
   OccurrenceFieldsFragment,
 } from '../../generated/graphql';
+import styles from './eventPage.module.scss';
+import EnrolmentFormSection from './occurrences/EnrolmentFormSection';
 
 export const EnrolmentFormContainer: React.FC<{
   neededOccurrences?: number;

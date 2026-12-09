@@ -1,5 +1,5 @@
-import { assertUnreachable } from './typescript.utils';
 import { SUPPORTED_LANGUAGES } from '../constants';
+import { assertUnreachable } from './typescript.utils';
 
 type QueryParamValue = string | string[];
 

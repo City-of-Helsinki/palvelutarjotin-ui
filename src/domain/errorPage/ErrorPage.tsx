@@ -3,10 +3,10 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './errorPage.module.scss';
 import type { I18nNamespace } from '../../types';
 import Container from '../app/layout/Container';
 import { ROUTES } from '../app/routes/constants';
+import styles from './errorPage.module.scss';
 
 const ErrorPage: React.FC<{
   title?: string;

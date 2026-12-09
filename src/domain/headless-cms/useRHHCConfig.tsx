@@ -9,11 +9,11 @@ import Link from 'next/link';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import AppConfig from './config';
-import { getRoutedInternalHrefForLocale } from './utils';
 import useLocale from '../../hooks/useLocale';
 import type { I18nNamespace } from '../../types';
 import getLanguageCode from '../../utils/getCurrentLanguageCode';
+import AppConfig from './config';
+import { getRoutedInternalHrefForLocale } from './utils';
 
 const CMS_API_DOMAIN = AppConfig.cmsOrigin;
 const APP_DOMAIN = AppConfig.origin;

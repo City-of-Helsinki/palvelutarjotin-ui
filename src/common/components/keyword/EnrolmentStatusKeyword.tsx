@@ -1,8 +1,8 @@
 import { useTranslation } from 'next-i18next';
 import * as React from 'react';
 
-import Keyword, { KeywordProps } from './Keyword';
 import type { I18nNamespace } from '../../../types';
+import Keyword, { KeywordProps } from './Keyword';
 
 export type EnrolmentStatusKeywordPropsType = {
   enrolmentStatus?: 'free_space_available' | 'full' | 'externally_unknown';

@@ -3,11 +3,6 @@ import type { UrlObject } from 'node:url';
 import { useTranslation } from 'next-i18next';
 import * as React from 'react';
 
-import EnrolmentStatusKeyword, {
-  EnrolmentStatusKeywordPropsType,
-} from './EnrolmentStatusKeyword';
-import Keyword, { KeywordProps } from './Keyword';
-import styles from './keyword.module.scss';
 import { ROUTES } from '../../../domain/app/routes/constants';
 import { KEYWORD_QUERY_PARAMS } from '../../../domain/events/constants';
 import {
@@ -18,6 +13,11 @@ import { KeywordFieldsFragment } from '../../../generated/graphql';
 import useLocale from '../../../hooks/useLocale';
 import type { I18nNamespace, Language } from '../../../types';
 import getLocalisedString from '../../../utils/getLocalisedString';
+import EnrolmentStatusKeyword, {
+  EnrolmentStatusKeywordPropsType,
+} from './EnrolmentStatusKeyword';
+import Keyword, { KeywordProps } from './Keyword';
+import styles from './keyword.module.scss';
 
 type KeywordsListProps = {
   keywords: KeywordFieldsFragment[];

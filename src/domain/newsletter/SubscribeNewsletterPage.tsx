@@ -4,11 +4,6 @@ import { Notification } from 'hds-react';
 import { Trans, useTranslation } from 'next-i18next';
 import * as React from 'react';
 
-import { NewsletterSubscribeFormFields } from './newsletterSubscribeForm/constants';
-import NewsletterSubscribeForm, {
-  defaultInitialValues,
-} from './newsletterSubscribeForm/NewsletterSubscribeForm';
-import styles from './subscribeNewsletterPage.module.scss';
 import { convertSubscribeFormData } from '../../clients/gruppo/lib/subscribers';
 import { ADMIN_EMAIL } from '../../constants';
 import useLocale from '../../hooks/useLocale';
@@ -16,6 +11,11 @@ import type { I18nNamespace } from '../../types';
 import Container from '../app/layout/Container';
 import PageWrapper from '../app/layout/PageWrapper';
 import { ROUTES } from '../app/routes/constants';
+import { NewsletterSubscribeFormFields } from './newsletterSubscribeForm/constants';
+import NewsletterSubscribeForm, {
+  defaultInitialValues,
+} from './newsletterSubscribeForm/NewsletterSubscribeForm';
+import styles from './subscribeNewsletterPage.module.scss';
 
 const SubscribeNewsletterPage: React.FC = () => {
   const { t } = useTranslation<I18nNamespace>();

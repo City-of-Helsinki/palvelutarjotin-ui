@@ -7,10 +7,10 @@ import { BreadcrumbListItem } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import CmsPageSearch from './CmsPageSearch/CmsPageSearch';
-import { getCmsCollectionList } from './utils';
 import { Page } from '../../../generated/graphql-cms';
 import type { I18nNamespace } from '../../../types';
+import CmsPageSearch from './CmsPageSearch/CmsPageSearch';
+import { getCmsCollectionList } from './utils';
 
 export const SEARCH_PANEL_TRESHOLD = 2;
 

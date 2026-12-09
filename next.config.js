@@ -3,7 +3,7 @@ const path = require('path');
 const {
   withThirdPartyLicenses,
 } = require('@city-of-helsinki/license-notices/next');
-const { withSentryConfig } = require('@sentry/nextjs');
+const { withSentryConfig } = require('@sentry/nextjs/config');
 
 const { i18n } = require('./next-i18next.config');
 const packageJson = require('./package.json');

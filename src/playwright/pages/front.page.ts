@@ -1,7 +1,7 @@
 import type { Page } from '@playwright/test';
 
-import { SearchCapablePage } from './searchCapable.page';
 import type { Language } from '../../types';
+import { SearchCapablePage } from './searchCapable.page';
 
 type AllowedFrontPagePaths = '/' | `/${Language}`;
 

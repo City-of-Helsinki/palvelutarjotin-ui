@@ -3,15 +3,6 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import React, { ReactElement } from 'react';
 
-import EnrolmentButton from './enrolmentButton/EnrolmentButton';
-import { EnrolmentFormContainer } from './EnrolmentFormContainer';
-import EventBasicInfo from './eventBasicInfo/EventBasicInfo';
-import { EventHero } from './EventHero';
-import styles from './eventPage.module.scss';
-import EventPageMeta from './eventPageMeta/EventPageMeta';
-import Occurrences from './occurrences/OccurrencesTable';
-import { QueueFormContainer } from './QueryFormContainer';
-import { getEventFields, shouldEventSupportQueueEnrolments } from './utils';
 import LoadingSpinner from '../../common/components/loadingSpinner/LoadingSpinner';
 import ShareLinks from '../../common/components/shareLinks/ShareLinks';
 import { useEventQuery } from '../../generated/graphql';
@@ -23,6 +14,15 @@ import PageWrapper from '../app/layout/PageWrapper';
 import { ENROLMENT_URL_PARAMS } from '../enrolment/constants';
 import NotFoundPage from '../notFoundPage/NotFoundPage';
 import { isEnrolmentStarted } from '../occurrence/utils';
+import EnrolmentButton from './enrolmentButton/EnrolmentButton';
+import { EnrolmentFormContainer } from './EnrolmentFormContainer';
+import EventBasicInfo from './eventBasicInfo/EventBasicInfo';
+import { EventHero } from './EventHero';
+import styles from './eventPage.module.scss';
+import EventPageMeta from './eventPageMeta/EventPageMeta';
+import Occurrences from './occurrences/OccurrencesTable';
+import { QueueFormContainer } from './QueryFormContainer';
+import { getEventFields, shouldEventSupportQueueEnrolments } from './utils';
 
 const EventPage = (): ReactElement => {
   const { t } = useTranslation<I18nNamespace>();

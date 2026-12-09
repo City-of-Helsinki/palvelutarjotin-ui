@@ -3,13 +3,13 @@ import NextLink from 'next/link';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './eventsPage.module.scss';
 import { usePopularKeywordsQuery } from '../../generated/graphql';
 import useLocale from '../../hooks/useLocale';
 import type { I18nNamespace } from '../../types';
 import localizedString from '../../utils/getLocalisedString';
 import Container from '../app/layout/Container';
 import { ROUTES } from '../app/routes/constants';
+import styles from './eventsPage.module.scss';
 
 /**
  * Fetch a list of popular keywords and a list of links.

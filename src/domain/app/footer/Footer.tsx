@@ -4,13 +4,13 @@ import dynamic from 'next/dynamic';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './footer.module.scss';
 import { DEFAULT_FOOTER_MENU_NAME } from '../../../constants';
 import useLocale from '../../../hooks/useLocale';
 import type { I18nNamespace } from '../../../types';
 import { isFeatureEnabled } from '../../../utils/featureFlags';
 import { getIsHrefExternal } from '../../headless-cms/useRHHCConfig';
 import { getRoutedInternalHrefForLocale } from '../../headless-cms/utils';
+import styles from './footer.module.scss';
 
 // FIXME: Dynamic import is used here to prevent a hydration issue.
 // For some reason, the Link is different in SSR compared to CSR.

@@ -2,10 +2,10 @@ import { Koros } from 'hds-react';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import styles from './bannerHero.module.scss';
-import { BANNER_IMAGE } from './constants';
 import type { I18nNamespace } from '../../types';
 import Container from '../app/layout/Container';
+import styles from './bannerHero.module.scss';
+import { BANNER_IMAGE } from './constants';
 
 const BannerHero: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
   const { t } = useTranslation<I18nNamespace>();

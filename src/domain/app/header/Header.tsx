@@ -5,13 +5,13 @@ import {
 import { useRouter } from 'next/router';
 import React from 'react';
 
-import HeaderNotification from './HeaderNotification';
-import { useCmsMenuItems } from './useCmsMenuItems';
-import { useGetPathnameForLanguage } from './useGetPathnameForLanguage';
 import useLocale from '../../../hooks/useLocale';
 import { HARDCODED_LANGUAGES } from '../../headless-cms/constants';
 import { getIsItemActive } from '../../headless-cms/utils';
 import { ROUTES } from '../routes/constants';
+import HeaderNotification from './HeaderNotification';
+import { useCmsMenuItems } from './useCmsMenuItems';
+import { useGetPathnameForLanguage } from './useGetPathnameForLanguage';
 
 const Header: React.FC = () => {
   const router = useRouter();

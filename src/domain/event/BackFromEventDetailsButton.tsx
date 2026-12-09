@@ -4,8 +4,8 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import React from 'react';
 
-import { createBackButtonHref } from './utils';
 import { SCROLL_RESTORATION_ELEMENT_ID_PREFIX } from '../events/constants';
+import { createBackButtonHref } from './utils';
 
 /**
  * Back to event search from the event details page.

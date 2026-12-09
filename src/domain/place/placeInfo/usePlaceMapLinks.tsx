@@ -1,7 +1,5 @@
 import { useTranslation } from 'next-i18next';
 
-import { PlaceInfoLinkProps } from './PlaceInfo';
-import { PlaceMapLinkEntryProps } from './PlaceMapLink';
 import { usePlaceQuery } from '../../../generated/graphql';
 import useLocale from '../../../hooks/useLocale';
 import type { I18nNamespace } from '../../../types';
@@ -10,6 +8,8 @@ import {
   generateServiceMapLink,
   getPlaceFields,
 } from '../utils';
+import { PlaceInfoLinkProps } from './PlaceInfo';
+import { PlaceMapLinkEntryProps } from './PlaceMapLink';
 
 function usePlaceMapLinks(props: PlaceInfoLinkProps): PlaceMapLinkEntryProps[] {
   const { id, language } = props;
