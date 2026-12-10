@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [2.23.5](https://github.com/City-of-Helsinki/palvelutarjotin-ui/compare/palvelutarjotin-ui-v2.23.4...palvelutarjotin-ui-v2.23.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* Dependabot alerts ([41a5708](https://github.com/City-of-Helsinki/palvelutarjotin-ui/commit/41a57088f7d8780b422c448ccb4d27e2217a9224))
+
 ## [2.23.4](https://github.com/City-of-Helsinki/palvelutarjotin-ui/compare/palvelutarjotin-ui-v2.23.3...palvelutarjotin-ui-v2.23.4) (2026-12-03)
 
 
