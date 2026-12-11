@@ -29,11 +29,11 @@ Teachers' UI for Kultus (formerly Palvelutarjotin).
     - [`pnpm codegen`](#pnpm-codegen)
     - [`pnpm lint`](#pnpm-lint)
     - [`pnpm format:code`](#pnpm-formatcode)
+    - [`pnpm typecheck`](#pnpm-typecheck)
     - [`pnpm test`](#pnpm-test)
     - [`pnpm test:changed`](#pnpm-testchanged)
     - [`pnpm test:coverage`](#pnpm-testcoverage)
     - [`pnpm update-runtime-env`](#pnpm-update-runtime-env)
-    - [`pnpm test:debug`](#pnpm-testdebug)
     - [`pnpm test:browser`](#pnpm-testbrowser)
     - [`pnpm test:browser:ci`](#pnpm-testbrowserci)
     - [`pnpm codegen:browser`](#pnpm-codegenbrowser)
@@ -347,12 +347,12 @@ This project uses [Husky](https://typicode.github.io/husky/#/) to manage Git hoo
 The pre-commit hook is configured to run the following commands:
 
 ```sh
-pnpm doctoc .
+pnpm doctoc . -u
 pnpm lint-staged --relative
 ```
 
-- `pnpm doctoc .`: This command updates the table of contents in your markdown files.
-- `pnpm lint-staged --relative`: This command runs linting on staged files to ensure they meet the project's coding standards. The lint-staged configuration can be found from [lint-staged.config.js](./lint-staged.config.js).
+- `pnpm doctoc . -u`: This command updates existing tables of contents in your markdown files.
+- `pnpm lint-staged --relative`: This command runs linting on staged files to ensure they meet the project's coding standards. The lint-staged configuration can be found in the `lint-staged` field of [package.json](./package.json).
   - Using `--relative` flag to reduce command line length,
     as the combined length of all the absolute paths for a large commit can get quite long
 
@@ -382,7 +382,7 @@ You will also see any lint errors in the console.
 
 #### `pnpm build`
 
-Builds the app for production to the `build` directory.
+Builds the app for production to the `.next` directory.
 It correctly bundles React in production mode and optimizes the build for the best performance.
 
 The build is minified and the filenames include the hashes.
@@ -408,11 +408,14 @@ Run linter to all the files in app
 #### `pnpm format:code`
 Fix all the linter errors
 
+#### `pnpm typecheck`
+Run TypeScript type-checking (`tsc --project ./tsconfig.json --noEmit`).
+
 #### `pnpm test`
 Launches the test runner in the interactive watch mode.
 
 #### `pnpm test:changed`
-Run relevant test based on changes sinces last commit, used in husky git commit hook
+Run relevant tests based on changes since the last commit (note: the pre-commit `lint-staged` hook runs `pnpm test:staged`).
 
 #### `pnpm test:coverage`
 Run tests and generate coverage report
@@ -421,9 +424,6 @@ Run tests and generate coverage report
 Generates `public/env-config.js` (and `public/test-env-config.js` when `NODE_ENV=test`) from runtime environment variables.
 
 This command is run automatically by `pnpm dev`, `pnpm start`, `pnpm test`, and `pnpm test:coverage`.
-
-#### `pnpm test:debug`
-Debug tests
 
 #### `pnpm test:browser`
 Run browser tests in local development.
@@ -465,13 +465,13 @@ The architecture of the React Helsinki Headless CMS is modular and designed for 
 
 ## Releases, changelogs and deployments
 
-The used environments are listed in [Service environments](#service-environments).
+The used environments are listed in [Environments](#environments).
 
 The application uses automatic semantic versions and is released using [Release Please](https://github.com/googleapis/release-please).
 
 > Release Please is a GitHub Action that automates releases for you. It will create a GitHub release and a GitHub Pull Request with a changelog based on conventional commits.
 
-Each time you merge a "normal" pull request, the release-please-action will create or update a "Release PR" with the changelog and the version bump related to the changes (they're named like `release-please--branches--master--components--palvelutarjotin-ui`).
+Each time you merge a "normal" pull request, the release-please-action will create or update a "Release PR" with the changelog and the version bump related to the changes (they're named like `release-please--branches--main--components--palvelutarjotin-ui`).
 
 To create a new release for an app, this release PR is merged, which creates a new release with release notes and a new tag. This tag will be picked by Azure pipeline and trigger a new deployment to staging. From there, the release needs to be manually released to production.
 
@@ -519,7 +519,7 @@ Sometimes there might be a merge conflict in release PR - this should resolve it
 
 1. Open [release-please github action](https://github.com/City-of-Helsinki/palvelutarjotin-ui/actions/workflows/release-please.yml)
 2. Click **Run workflow**
-3. Check Branch is **master**
+3. Check Branch is **main**
 4. Leave label field empty. New label is not needed to fix merge issues
 5. Click **Run workflow** -button
 
@@ -529,7 +529,7 @@ There's also a CLI for debugging and manually running releases available for rel
 
 When a Release-Please pull request is merged and a version tag is created (or a proper tag name for a commit is manually created), this tag will be picked by Azure pipeline, which then triggers a new deployment to staging. From there, the deployment needs to be manually approved to allow it to proceed to the production environment.
 
-The tag name is defined in the [azure-pipelines-release.yml](./azure-pipelines-release.yml).
+The tag name is defined in [pipelines/kultus-ui-release.yml](./pipelines/kultus-ui-release.yml).
 
 ## Learn More
 
