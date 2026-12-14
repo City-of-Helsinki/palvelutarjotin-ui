@@ -1,15 +1,11 @@
-# Don't allow dependencies to be used before they have been released for at least 1 week
-minimumReleaseAge: 10080
+# Don't allow dependencies to be used before they have been released for at least 4 days
+minimumReleaseAge: 5760
 
 # Don't warn about ignored build scripts
 ignoredBuiltDependencies: []
 
 # Hoist all dependencies to the root of node_modules, for better compatibility with packages that expect flat node_modules
 shamefullyHoist: true
-
-peerDependencyRules:
-  allowedVersions:
-    eslint: "10"
 
 overrides:
   # The React Apollo codegen plugin still uses plugin-helpers 6.x with utils 11.x.
@@ -22,6 +18,8 @@ overrides:
   "cross-spawn@>=7 <8": "^7.1.1"
   "csstype": "3.2.3"
   "dompurify": ">=3.5.0"
+  # eslint-plugin-jsx-a11y works with ESLint 10 despite its peer range.
+  "eslint-plugin-jsx-a11y@6.10.2>eslint:peer": "^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9 || ^10"
   "fast-uri": ">=3.1.4"
   "glob": ">=14.0.6 <15.0.0"
   "immutable": ">=5.1.8"

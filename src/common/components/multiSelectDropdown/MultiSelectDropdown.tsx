@@ -176,18 +176,21 @@ const MultiSelectDropdown: React.FC<MultiselectDropdownProps> = ({
     return !!current?.contains(active);
   };
 
-  const closeMenuIfOutside = (target: EventTarget | null) => {
+  const closeMenuIfOutside = React.useCallback((target: EventTarget | null) => {
     const current = dropdown.current;
 
     // Close menu when interacting outside of the component
     if (!(target instanceof Node && current?.contains(target))) {
       setIsMenuOpen(false);
     }
-  };
+  }, []);
 
-  const handleDocumentClick = (event: MouseEvent) => {
-    closeMenuIfOutside(event.target);
-  };
+  const handleDocumentClick = React.useCallback(
+    (event: MouseEvent) => {
+      closeMenuIfOutside(event.target);
+    },
+    [closeMenuIfOutside]
+  );
 
   const toggleOption = React.useCallback(
     (option: string) => {
@@ -220,9 +223,12 @@ const MultiSelectDropdown: React.FC<MultiselectDropdownProps> = ({
     setIsMenuOpen(!isMenuOpen);
   }, [isMenuOpen]);
 
-  const handleDocumentFocusin = (event: FocusEvent) => {
-    closeMenuIfOutside(event.target);
-  };
+  const handleDocumentFocusin = React.useCallback(
+    (event: FocusEvent) => {
+      closeMenuIfOutside(event.target);
+    },
+    [closeMenuIfOutside]
+  );
 
   React.useEffect(() => {
     setupKeyboardNav();
@@ -234,7 +240,12 @@ const MultiSelectDropdown: React.FC<MultiselectDropdownProps> = ({
       document.removeEventListener('click', handleDocumentClick);
       document.removeEventListener('focusin', handleDocumentFocusin);
     };
-  }, [setupKeyboardNav, teardownKeyboardNav]);
+  }, [
+    setupKeyboardNav,
+    teardownKeyboardNav,
+    handleDocumentClick,
+    handleDocumentFocusin,
+  ]);
 
   const setFocusToInput = () => {
     inputRef.current?.focus();
