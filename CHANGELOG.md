@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://www.conventionalcommits.org/) for commit guidelines.
 
+## [2.24.0](https://github.com/City-of-Helsinki/palvelutarjotin-ui/compare/palvelutarjotin-ui-v2.23.5...palvelutarjotin-ui-v2.24.0) (2026-12-26)
+
+
+### Features
+
+* Update pnpm to version 12.28.0 ([ce8dcba](https://github.com/City-of-Helsinki/palvelutarjotin-ui/commit/ce8dcba2f2eb58df3b9b2974252a6f6a2004ccd0))
+
 ## [2.23.5](https://github.com/City-of-Helsinki/palvelutarjotin-ui/compare/palvelutarjotin-ui-v2.23.4...palvelutarjotin-ui-v2.23.5) (2026-12-10)
 
 
