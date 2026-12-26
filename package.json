@@ -1,6 +1,6 @@
 {
   "name": "palvelutarjotin-ui",
-  "version": "2.23.5",
+  "version": "2.24.0",
   "private": true,
   "packageManager": "pnpm@12.28.0",
   "engines": {
